@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="5.0.0" version="1.0">
+  This file is intended to be loaded by Logisim-evolution v5.0.0(https://github.com/logisim-evolution/).
+
+  <lib desc="#Wiring" name="0">
+    <tool name="Pin">
+      <a name="appearance" val="classic"/>
+    </tool>
+  </lib>
+  <lib desc="#Gates" name="1"/>
+  <lib desc="#Plexers" name="2"/>
+  <lib desc="#Arithmetic" name="3"/>
+  <lib desc="#FPArithmetic" name="4"/>
+  <lib desc="#Memory" name="5"/>
+  <lib desc="#I/O" name="6"/>
+  <lib desc="#TTL" name="7"/>
+  <lib desc="#TCL" name="8"/>
+  <lib desc="#Base" name="9"/>
+  <lib desc="#BFH-Praktika" name="10"/>
+  <lib desc="#Input/Output-Extra" name="11"/>
+  <lib desc="#Soc" name="12"/>
+  <main name="full_adder"/>
+  <options>
+    <a name="gateUndefined" val="ignore"/>
+    <a name="simlimit" val="1000"/>
+    <a name="simrand" val="0"/>
+  </options>
+  <mappings>
+    <tool map="Button2" name="Poke Tool"/>
+    <tool map="Button3" name="Menu Tool"/>
+    <tool map="Ctrl Button1" name="Menu Tool"/>
+  </mappings>
+  <toolbar>
+    <tool name="Poke Tool"/>
+    <tool name="Edit Tool"/>
+    <tool name="Wiring Tool"/>
+    <tool name="Text Tool"/>
+    <tool name="Image"/>
+    <sep/>
+    <tool name="Pin"/>
+    <tool name="Pin">
+      <a name="facing" val="west"/>
+      <a name="type" val="output"/>
+    </tool>
+    <sep/>
+    <tool name="NOT Gate"/>
+    <tool name="AND Gate"/>
+    <tool name="OR Gate"/>
+    <tool name="XOR Gate"/>
+    <tool name="NAND Gate"/>
+    <tool name="NOR Gate"/>
+    <sep/>
+    <tool name="D Flip-Flop"/>
+    <tool name="Register"/>
+  </toolbar>
+  <circuit name="full_adder">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="full_adder"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(130,160)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="X"/>
+    </comp>
+    <comp lib="0" loc="(130,200)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="Y"/>
+    </comp>
+    <comp lib="0" loc="(130,240)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="Z"/>
+    </comp>
+    <comp lib="0" loc="(430,200)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="S"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(530,120)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="C"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="1" loc="(280,100)" name="AND Gate">
+      <a name="label" val="K"/>
+    </comp>
+    <comp lib="1" loc="(280,180)" name="XOR Gate">
+      <a name="label" val="L"/>
+    </comp>
+    <comp lib="1" loc="(390,140)" name="AND Gate">
+      <a name="label" val="M"/>
+    </comp>
+    <comp lib="1" loc="(400,200)" name="XOR Gate">
+      <a name="label" val="N"/>
+    </comp>
+    <comp lib="1" loc="(490,120)" name="OR Gate">
+      <a name="label" val="O"/>
+    </comp>
+    <wire from="(130,160)" to="(200,160)"/>
+    <wire from="(130,200)" to="(170,200)"/>
+    <wire from="(130,240)" to="(320,240)"/>
+    <wire from="(170,200)" to="(220,200)"/>
+    <wire from="(170,80)" to="(170,200)"/>
+    <wire from="(170,80)" to="(230,80)"/>
+    <wire from="(200,120)" to="(200,160)"/>
+    <wire from="(200,120)" to="(230,120)"/>
+    <wire from="(200,160)" to="(220,160)"/>
+    <wire from="(280,100)" to="(440,100)"/>
+    <wire from="(280,180)" to="(300,180)"/>
+    <wire from="(300,120)" to="(300,180)"/>
+    <wire from="(300,120)" to="(340,120)"/>
+    <wire from="(300,180)" to="(340,180)"/>
+    <wire from="(320,160)" to="(320,220)"/>
+    <wire from="(320,160)" to="(340,160)"/>
+    <wire from="(320,220)" to="(320,240)"/>
+    <wire from="(320,220)" to="(340,220)"/>
+    <wire from="(390,140)" to="(440,140)"/>
+    <wire from="(400,200)" to="(430,200)"/>
+    <wire from="(490,120)" to="(530,120)"/>
+  </circuit>
+  <circuit name="half_adder">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="half_adder"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(180,170)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="X"/>
+    </comp>
+    <comp lib="0" loc="(180,210)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="Y"/>
+    </comp>
+    <comp lib="0" loc="(370,110)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="C"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(370,190)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="S"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="1" loc="(330,110)" name="AND Gate">
+      <a name="label" val="K"/>
+    </comp>
+    <comp lib="1" loc="(330,190)" name="XOR Gate">
+      <a name="label" val="L"/>
+    </comp>
+    <wire from="(180,170)" to="(250,170)"/>
+    <wire from="(180,210)" to="(220,210)"/>
+    <wire from="(220,210)" to="(270,210)"/>
+    <wire from="(220,90)" to="(220,210)"/>
+    <wire from="(220,90)" to="(280,90)"/>
+    <wire from="(250,130)" to="(250,170)"/>
+    <wire from="(250,130)" to="(280,130)"/>
+    <wire from="(250,170)" to="(270,170)"/>
+    <wire from="(330,110)" to="(370,110)"/>
+    <wire from="(330,190)" to="(370,190)"/>
+  </circuit>
+  <circuit name="RCA">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="RCA"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(80,200)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="A0"/>
+    </comp>
+    <comp lib="0" loc="(80,220)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="B0"/>
+    </comp>
+    <comp lib="0" loc="(80,310)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="S"/>
+    </comp>
+    <comp loc="(360,200)" name="full_adder"/>
+    <comp loc="(360,200)" name="full_adder"/>
+    <comp loc="(630,200)" name="full_adder"/>
+    <comp loc="(630,200)" name="full_adder"/>
+    <comp loc="(900,200)" name="full_adder"/>
+    <comp loc="(900,200)" name="full_adder"/>
+    <wire from="(100,310)" to="(100,320)"/>
+    <wire from="(100,320)" to="(110,320)"/>
+    <wire from="(110,250)" to="(110,320)"/>
+    <wire from="(80,310)" to="(100,310)"/>
+  </circuit>
+</project>
