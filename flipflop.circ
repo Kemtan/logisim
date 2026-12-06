@@ -439,4 +439,88 @@
     <wire from="(470,190)" to="(490,190)"/>
     <wire from="(490,150)" to="(490,190)"/>
   </circuit>
+  <circuit name="soal2022_19">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="soal2022_19"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(230,190)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="X"/>
+    </comp>
+    <comp lib="0" loc="(420,340)" name="Clock">
+      <a name="appearance" val="NewPins"/>
+    </comp>
+    <comp lib="0" loc="(500,280)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="Q1"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(620,340)" name="Clock">
+      <a name="appearance" val="NewPins"/>
+    </comp>
+    <comp lib="0" loc="(720,210)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Z"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(720,300)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Q2"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="1" loc="(310,280)" name="AND Gate">
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="1" loc="(310,320)" name="AND Gate">
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="1" loc="(380,300)" name="OR Gate"/>
+    <comp lib="1" loc="(590,300)" name="AND Gate">
+      <a name="inputs" val="3"/>
+    </comp>
+    <comp lib="1" loc="(680,210)" name="AND Gate"/>
+    <comp lib="5" loc="(430,290)" name="D Flip-Flop">
+      <a name="appearance" val="logisim_evolution"/>
+    </comp>
+    <comp lib="5" loc="(630,290)" name="D Flip-Flop">
+      <a name="appearance" val="logisim_evolution"/>
+    </comp>
+    <wire from="(230,190)" to="(250,190)"/>
+    <wire from="(250,190)" to="(250,290)"/>
+    <wire from="(250,190)" to="(520,190)"/>
+    <wire from="(250,290)" to="(250,310)"/>
+    <wire from="(250,290)" to="(280,290)"/>
+    <wire from="(250,310)" to="(280,310)"/>
+    <wire from="(250,330)" to="(250,370)"/>
+    <wire from="(250,330)" to="(280,330)"/>
+    <wire from="(250,370)" to="(520,370)"/>
+    <wire from="(270,230)" to="(270,270)"/>
+    <wire from="(270,230)" to="(480,230)"/>
+    <wire from="(270,270)" to="(280,270)"/>
+    <wire from="(310,280)" to="(330,280)"/>
+    <wire from="(310,320)" to="(330,320)"/>
+    <wire from="(380,300)" to="(420,300)"/>
+    <wire from="(480,230)" to="(480,300)"/>
+    <wire from="(480,230)" to="(630,230)"/>
+    <wire from="(480,300)" to="(500,300)"/>
+    <wire from="(480,340)" to="(510,340)"/>
+    <wire from="(500,280)" to="(500,300)"/>
+    <wire from="(510,300)" to="(510,340)"/>
+    <wire from="(510,300)" to="(540,300)"/>
+    <wire from="(520,190)" to="(520,280)"/>
+    <wire from="(520,190)" to="(630,190)"/>
+    <wire from="(520,280)" to="(540,280)"/>
+    <wire from="(520,320)" to="(520,370)"/>
+    <wire from="(520,320)" to="(540,320)"/>
+    <wire from="(520,370)" to="(700,370)"/>
+    <wire from="(590,300)" to="(620,300)"/>
+    <wire from="(680,210)" to="(720,210)"/>
+    <wire from="(680,300)" to="(720,300)"/>
+    <wire from="(680,340)" to="(700,340)"/>
+    <wire from="(700,340)" to="(700,370)"/>
+  </circuit>
 </project>
