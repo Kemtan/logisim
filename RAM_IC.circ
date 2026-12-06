@@ -37,7 +37,9 @@
     <tool name="Text Tool"/>
     <tool name="Image"/>
     <sep/>
-    <tool name="Pin"/>
+    <tool name="Pin">
+      <a name="facing" val="north"/>
+    </tool>
     <tool name="Pin">
       <a name="facing" val="west"/>
       <a name="type" val="output"/>
